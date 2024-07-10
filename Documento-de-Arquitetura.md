@@ -4,7 +4,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
-![Diagrama sem nome drawio](https://github.com/anavicrr2/Ana-Vit-ria/assets/163913059/00f9d81f-fa11-4b17-889b-560724d1bcbb)
+![Diagrama caso de uso drawio (1)](https://github.com/anavicrr2/Ana-Vit-ria/assets/163913059/40958286-8ef1-42d4-872b-35bff3e9e632)
+
 # 2.1 Atores de Casos de Uso
 |Ator   |Descrição|
 --------|---------|
