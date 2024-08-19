@@ -22,6 +22,16 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |UC05 - Autorizar posse das chaves|altorizar uma solicitação de pose de chave|
 |UC06 - Retirar posse das chaves|retirar cadastrar a devolução de uma  chave de um o usuário|
 |UC07 - Mover chave|cadastrar,editar,remover e atualizar os dados de uma chave|
+# Visão Lógica
+## 3.1 Classes
+
+
+![Diagrama sem nome drawio (2)](https://github.com/user-attachments/assets/26aee834-9f76-40af-9fe8-24f59c175e4a)
+
+## 3.2 Colaboração entre Classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+### 3.2.1 Cartão CRC
+
 
 
 
