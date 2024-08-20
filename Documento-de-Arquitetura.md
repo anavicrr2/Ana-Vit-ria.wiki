@@ -14,6 +14,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Vigilante|O responsável por consultar a posse das chaves|
 ## 2.2 Descrições de Casos de Uso
 |Caso de Uso|Descrição|
+
+
+
 |-----------|---------|
 |UC01 -Cadastrar a posse das chaves|cadastrar a entrega da chave para o usuário|
 |UC02 - Consultar a posse das chaves|Identificar qual o usuário está com o uso das chaves|
@@ -32,6 +35,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ### 3.2.1 Cartão CRC
 
+recent:///a718499fde36b064fdfeff8766c4e976
 
 
 
