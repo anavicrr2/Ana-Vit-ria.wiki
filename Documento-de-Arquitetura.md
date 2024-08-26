@@ -43,19 +43,19 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 **Classe**: Posse
 
 **Responsabilidades**: cadastrar() - cadastrar a posse de uma chave para um usuário.
-- verificar se o usuário existe.
-- criar objeto usuário com a matrícula do usuário repassada
-- verificar se a chave(código) existe.
+- Verificar se o usuário existe.
+- Criar objeto usuário com a matrícula do usuário repassada
+- Verificar se a chave(código) existe.
 - Criar objeto chave
-- verificar se chave está disponível
-- verificar se o usuário tem autorização.
--add data de entrega da chave.
--mudar a chave para indisponível.
+- Verificar se chave está disponível
+- Verificar se o usuário tem autorização.
+-Add data de entrega da chave.
+-Mudar a chave para indisponível.
 
 **Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
 - Verificar se a chave existe.
--cadastrar data  de devolução.
--mudar  chave  para  disponível.
+- Cadastrar data  de devolução.
+- Mudar  chave  para  disponível.
  
 
 
