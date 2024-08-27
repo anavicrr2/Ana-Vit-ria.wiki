@@ -59,17 +59,26 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Mudar  chave  para  disponível.
 
 **Responsabilidade**: Pesquisar() - Pesquisar à posse da chave.
--Se uma chave for informada, Verificar se a chave existe
-Exibir os dados do usuário que está com á chave.
--Caso contrario, se um usuário for informado,Verificar se esse usuário existe
--Exibir os dados da chave que está de posse do usuário.
+- Se uma chave for informada, Verificar se a chave existe
+- Exibir os dados do usuário que está com á chave.
+- Caso contrario, se um usuário for informado,Verificar se esse usuário existe
+- Exibir os dados da chave que está de posse do usuário.
 
-**Responsabilidade**:emAberto() -Listar todas as chaves não devolvidas. 
+**Responsabilidade**:emAberto() -Listar todas as chaves não devolvidas.
+- Filtrar as posses que não tem  data de devolução registradas
+- Retornar as posses que estão em aberto.
+  
 
 **Responsabilidade**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
+- Verificar se a chave foi devolvida verificando a data de devolução.
+- gerar uma notificação,que pode ser enviada  por e-mail.
+- enviar notificação aos usuários.
 
 **Responsabilidade**: tranferir() - Transferir a posse de uma chave para outro usuário.
- 
+- Exibir lista de pessoas
+- Informar data de entrega
+- Mudar posse da chave do antigo usuario par o novo usuario
+- Informar novo usuário.
 
 
 
