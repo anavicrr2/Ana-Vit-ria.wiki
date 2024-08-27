@@ -44,18 +44,31 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 
 **Responsabilidades**: cadastrar() - cadastrar a posse de uma chave para um usuário.
 - Verificar se o usuário existe.
-- Criar objeto usuário com a matrícula do usuário repassada
+- Criar objeto usuário com a matrícula do usuário repassada.
 - Verificar se a chave(código) existe.
-- Criar objeto chave
-- Verificar se chave está disponível
+- Criar objeto chave.
+- Verificar se chave está disponível.
 - Verificar se o usuário tem autorização.
--Add data de entrega da chave.
--Mudar a chave para indisponível.
+- Validar usuário com senha.
+- Add data de entrega da chave.
+- Mudar a chave para indisponível.
 
 **Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
 - Verificar se a chave existe.
 - Cadastrar data  de devolução.
 - Mudar  chave  para  disponível.
+
+**Responsabilidade**: Pesquisar() - Pesquisar à posse da chave.
+-Se uma chave for informada, Verificar se a chave existe
+Exibir os dados do usuário que está com á chave.
+-Caso contrario, se um usuário for informado,Verificar se esse usuário existe
+-Exibir os dados da chave que está de posse do usuário.
+
+**Responsabilidade**:emAberto() -Listar todas as chaves não devolvidas. 
+
+**Responsabilidade**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
+
+**Responsabilidade**: tranferir() - Transferir a posse de uma chave para outro usuário.
  
 
 
